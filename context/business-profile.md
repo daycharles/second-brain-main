@@ -6,37 +6,36 @@ type: context
 
 ## Role
 
-- [Your title/role]
-- [Department or team]
+- Charles Day
+- Manager/Software Engineer
 
 ## Company
 
-- **Name:** [Company name]
-- **Industry:** [Industry]
-- **Size:** [Team size or company size]
+- **Name:** Cushing Systems
+- **Industry:** Public Safety Software
+- **Size:** 2
 
 ## Current Focus Areas
 
-- [Project or initiative 1]
-- [Project or initiative 2]
-- [Project or initiative 3]
+- Production Release Process
+- PSIMSAnywhere
+- PSIMS Classic
 
 ## Key Stakeholders
 
-- [Name] — [Role/relationship]
-- [Name] — [Role/relationship]
+- Joe Kadhim— Director
+- Matt Watson— V.P. 
 
-## Tools & Systems
+## Language & Frameworks
 
-- [Tool 1] — [What it's used for]
-- [Tool 2] — [What it's used for]
+-  C# — .Net Framework, .Net Core, WPF, Windows forms
+-  C++ — Microsoft Foundation Classes (MFC)
+-  Sql — Sql Server 
 
 ## Priorities This Quarter
 
-1. [Priority 1]
-2. [Priority 2]
-3. [Priority 3]
+1. TBD
 
 ## Notes
 
-[Any additional context that helps your AI assistant understand your work environment]
+I wear many hats including software developer, scrum master, manager, and devops. I need to keep my workspace clean and organized.
